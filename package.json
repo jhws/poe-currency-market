@@ -1,0 +1,24 @@
+{
+  "name": "poe-currency-market",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds inefficient currency-exchange ratios in Path of Exile that can be profited from by swapping currencies in a loop.",
+  "bin": {
+    "poe-currency-market": "./dist/cli.js"
+  },
+  "scripts": {
+    "start": "tsx src/cli.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "refresh-names": "node scripts/fetch-currency-names.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
